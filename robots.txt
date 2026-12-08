@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /stillroom/cart/
+Disallow: /stillroom/checkout/
+Disallow: /stillroom/wishlist/
+
+Sitemap: https://plmh3333-hash.github.io/stillroom/sitemap.xml
